@@ -12,11 +12,11 @@ This connects to Vanderbei's (1989) martingale system theorem, which proves that
 
 ## Methodology
 
-1. **Price process** — simulate a symmetric random walk (zero-drift martingale) to isolate strategy effects from market drift; a positive-drift variant is used separately to test DCA under realistic market conditions.
-2. **DCA simulation** — fixed contribution per period, tracking cumulative units, average cost basis, portfolio value, and P&L.
-3. **Martingale simulation** — base bet doubled after each loss and reset after each win, with ruin defined as insufficient capital to cover the next required bet or hitting a maximum consecutive-loss cap (proxy for a broker margin limit).
-4. **Monte Carlo ruin analysis** — ruin probability estimated across a range of starting capital levels (1,500–2,000 simulations per level) to trace out the classic gambler's-ruin curve.
-5. **Distribution comparison** — 3,000 simulated terminal outcomes per strategy, compared by shape, mean, median, and tail behaviour.
+1. **Price process** - simulate a symmetric random walk (zero-drift martingale) to isolate strategy effects from market drift; a positive-drift variant is used separately to test DCA under realistic market conditions.
+2. **DCA simulation** - fixed contribution per period, tracking cumulative units, average cost basis, portfolio value, and P&L.
+3. **Martingale simulation** - base bet doubled after each loss and reset after each win, with ruin defined as insufficient capital to cover the next required bet or hitting a maximum consecutive-loss cap (proxy for a broker margin limit).
+4. **Monte Carlo ruin analysis** - ruin probability estimated across a range of starting capital levels (1,500–2,000 simulations per level) to trace out the classic gambler's-ruin curve.
+5. **Distribution comparison** - 3,000 simulated terminal outcomes per strategy, compared by shape, mean, median, and tail behaviour.
 
 ## Key Results
 
